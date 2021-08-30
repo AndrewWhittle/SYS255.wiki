@@ -1,2 +1,2 @@
-1. By right clicking a VM, you can access settings such as editing for the VM itself. Here you can change CPU, memory and network adapters
-2. 
+1. By right clicking a VM in vSphere, you can access settings such as editing for the VM itself. Here you can change CPU, memory and network adapters
+2. Network interfaces can be reassigned through the first option when prompted in the shell

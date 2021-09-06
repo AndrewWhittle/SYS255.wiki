@@ -1,0 +1,1 @@
+* The Active Domain acts a boss for our workstations

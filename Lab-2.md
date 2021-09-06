@@ -1,2 +1,7 @@
 * The Active Domain acts a boss for our workstations
 * The server manager can be used as a hug to access IP config, name config etc
+* In this lab we're turning ad01 into the active directory
+* To accomplish this, in the server manager, under the manage tab, add roles and features
+>* This sets the server as the primary domain controller
+>* the server must still be promoted though which means creating a new forest
+* We then add a DNS record so that we can ping fw01-rubeus by name and not ip

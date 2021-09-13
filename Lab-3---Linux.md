@@ -1,36 +1,36 @@
-* nmtui
+* `nmtui`
 >* network config environment
-* ifconfig
+* `ifconfig`
 >* config enviorment
-* systemctl restart network
+* `systemctl restart network`
 >* restart network connection
-* userad (insert username)
+* `userad (insert username)`
 >* creates a new user
-* passwd (username)
+* `passwd (username)`
 >* edits password for a user
-* usermod -aG wheel (username)
+* `usermod -aG wheel (username)`
 >* we used this command to append our username to a group
-* sudo
+* `sudo`
 >* elevate privileges for one command
->* sudo -i
+>* `sudo -i`
 >>* elevates users privileges for an extended time
 * Linux users are typically managed remotely through SSH
->* we used ssh username@workstation-username to set this up
-* pwd
+>* we used `ssh username@workstation-username` to set this up
+* `pwd`
 >* shows present working director
-* cd /home
+* `cd /home`
 >* navigate to home directory
-* ls
+* `ls`
 >* list contents
-* cd
+* `cd`
 >* navigates up a directory
->* cd ~
+>* `cd ~`
 >>* go to home directory
-* ls -l
+* `ls -l`
 >* list files and directories
-* man hier
+* `man hier`
 >* shows manual page for each directory in the file hierarchy
-* cd ~
+* `cd ~`
 >* go to home directory
-* mkdir
+* `mkdir`
 >* create new directory

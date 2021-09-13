@@ -14,3 +14,15 @@
 >* sets user as administrator
 * Linux users are typically managed remotely through SSH
 >* we used ssh username@workstation-username to set this up
+* pwd
+>* shows present working director
+* cd /home
+>* navigate to home directory
+* ls
+>* list contents
+* cd
+>* navigates up a directory
+* ls -l
+>* list files and directories
+* man hier
+>* shows manual page for each directory in the file hierarchy

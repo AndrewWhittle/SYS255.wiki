@@ -36,3 +36,5 @@
 >* go to home directory
 * `mkdir`
 >* create new directory
+* 'cat filename'
+>* concatenate file

@@ -12,3 +12,5 @@
 >* we used this command to append our username to a group
 * sudo -i
 >* sets user as administrator
+* Linux users are typically managed remotely through SSH
+>* we used ssh username@workstation-username to set this up

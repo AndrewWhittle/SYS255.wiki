@@ -10,8 +10,10 @@
 >* edits password for a user
 * usermod -aG wheel (username)
 >* we used this command to append our username to a group
-* sudo -i
->* sets user as administrator
+* sudo
+>* elevate privileges for one command
+>* sudo -i
+>>* elevates users privileges for an extended time
 * Linux users are typically managed remotely through SSH
 >* we used ssh username@workstation-username to set this up
 * pwd
@@ -22,6 +24,8 @@
 >* list contents
 * cd
 >* navigates up a directory
+>* cd ~
+>>* go to home directory
 * ls -l
 >* list files and directories
 * man hier

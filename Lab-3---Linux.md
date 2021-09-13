@@ -22,6 +22,8 @@
 >* navigate to home directory
 * `ls`
 >* list contents
+>* `ls -la`
+>>* shows hidden files
 * `cd`
 >* navigates up a directory
 >* `cd ~`

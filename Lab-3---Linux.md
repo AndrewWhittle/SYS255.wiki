@@ -26,3 +26,7 @@
 >* list files and directories
 * man hier
 >* shows manual page for each directory in the file hierarchy
+* cd ~
+>* go to home directory
+* mkdir
+>* create new directory

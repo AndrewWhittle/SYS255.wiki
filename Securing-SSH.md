@@ -1,0 +1,1 @@
+To secure SSH from root access, the SSHD_config file needs to be edited. By changing PermitRootLogin to "no", you can remove the ability to ssh into the root.

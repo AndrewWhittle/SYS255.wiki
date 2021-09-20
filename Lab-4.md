@@ -1,0 +1,1 @@
+* We used PuTTY to remotely connect

@@ -4,9 +4,7 @@
 >* Adds a userName to groupName
 * `gpasswd -d userName groupName`
 >* Removes userName from groupName
-* `chmod +rwx fileName`
->* Changes rwx permissions for the owner of filename
->* rwx permissions are made up of four sections
+* rwx permissions are made up of four sections
 >* At the beginning:
 >>* "-" = file
 >>* "d" = directory
@@ -15,3 +13,5 @@
 >>* r stands for read
 >>* w stands for write
 >>* x stands for execute
+* `chmod +rwx fileName`
+>* Changes rwx permissions for the owner of filename

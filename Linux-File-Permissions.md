@@ -25,3 +25,5 @@
 >* givers read permission to everyone
 * `chmod ugo+rwx fileName`
 >* gives read, write, execute permissions to all users 
+* `chown userName fileName`
+>* change ownership of fileName to userName

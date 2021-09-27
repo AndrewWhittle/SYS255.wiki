@@ -1,4 +1,4 @@
-## Programs
+## Commands
 * `nmtui`
 >* network config environment
 * `ifconfig`

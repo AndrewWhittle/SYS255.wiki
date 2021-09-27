@@ -15,6 +15,7 @@
 >>* This is down through `firewall-cmd --add-service=dhcp --permanent`
 >>* then the firewall needs to be reloaded `firewall-cmd --reload`
 >>* To verify type `firewall-cmd --list-all` and make sure DHCP appears under services
+>* Lastly, as a privileged user, re-configure networking to use dynamic addressing instead of static
 
 ## Deliverable 5
 * DHCP is made up of multiple components that all help to keep things running. A client workstation will send out a discovery signal, and an offer will be sent in return in the form of an offer from the client server. From there the client will request the offered IP and receive an acknowledgment, acknowledging that the IP has been received. Leasing is also crucial to DHCP as it determines how long a client will retain that IP address.

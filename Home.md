@@ -4,3 +4,4 @@
 * [Lab 4](https://github.com/AndrewWhittle/SYS255/wiki/Lab-4)
 * [Securing SSH](https://github.com/AndrewWhittle/SYS255/wiki/Securing-SSH)
 * [Linux File Permissions](https://github.com/AndrewWhittle/SYS255/wiki/Linux-File-Permissions)
+* [Lab 5](https://github.com/AndrewWhittle/SYS255/wiki/Lab-5---ADDS-and-Group-Policy)
